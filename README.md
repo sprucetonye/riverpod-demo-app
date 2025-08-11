@@ -45,7 +45,7 @@ This layout promotes **scalability** and **testability** by separating UI, state
 1. **Clone the repo:**
 
    ```bash
-   git clone https://github.com/your-username/riverpod-demo-app.git
+   git clone https://github.com/sprucetonye/riverpod-demo-app.git
    cd riverpod-demo-app
 
    ```
